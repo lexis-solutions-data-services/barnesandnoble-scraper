@@ -17,9 +17,7 @@ An Apify actor to scrape ebooks from [barnesandnoble.com](https://www.barnesandn
 | Stat | Value |
 |------|-------|
 | **Version** | `0.1.3` |
-| **Total Runs** | 466 |
-| **Total Users** | 20 |
-| **Stats Date** | Nov 30, 2025 |
+| **Last Update** | Nov 30, 2025 |
 
 ---
 
